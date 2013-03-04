@@ -7,9 +7,9 @@ I hope to:
 * Use some C++11 features, e.g. :-
   * override - helps avoid accidental virtual mismatches (of which there are a few).
   * lambda functions.
-* Add documentation :-
+* Add documentation to aid my terrible memory :-
   * I have added doxygen documentation generation.
-  * Hope to add _partial_ documentation, mostly for layout. Docs also to aid my terrible memory.
+  * Hope to add _partial_ documentation, mostly for layout.
 * Reduce memory footprint of each control.
 * Fix type warnings.
 * Add more controls.
