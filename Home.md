@@ -13,6 +13,7 @@ I hope to:
 * Reduce memory footprint of each control.
 * Fix type warnings.
 * Add more controls.
+* [Unicode Support](Unicode Support).
 
 ## Thanks
 
