@@ -5,13 +5,19 @@ GWEN TextObjects contain Unicode wide strings and narrow ASCII strings (i.e. the
 
 ## Options
 
-### wstring
+### All wstring
 
 * Make all GWEN strings wide strings. Remove TextObject.
 * Convert the whole library to use wide strings.
-* Allegro would have to convert to UTF8 on the fly (which it does now).
+* Allegro would have to convert to UTF8 on the fly (which it does now). (Cache converted strings?)
 
 ### TextObject contains UTF8
 
-* TextObject contains wide string (UnicodeString).
+* Change the non-wide string in TextObject to be UTF8. This could then be passed to Renderers that require this (like Allegro).
+  * It may be the case that this is what is supposed to be happening at the moment and this is a bug. There are no comments or docmentation so I don't know. The Unicode string is passed to the Renderer anyway.
+* Renderers are changed to receive TextObjects instead of Unicode strings.
 
+### Compile option narrow/wide
+
+* A compile-time option is added to allow choice of narrow (e.g. UTF8) or wide (e.g. UTF16) strings.
+* All string handling is abstracted internally.
