@@ -1,9 +1,11 @@
-## Motivation
+### Motivation
 
-The "gwork" (GWen fork) _branch_ contains various changes. GWEN can become quite tightly integrated with your application so many of these changes are to suit my needs.
+The "gwork" (GWen foRK) _branch_ contains various changes. Please read the gwork branch [README][1] file for details.
 
 I hope to:
 
+* Fix warnings and bugs.
+  * GWEN contains a lot of warnings if you use the default settings on most compilers. Many of these are turned off using pragmas in MSVC.
 * Use some C++11 features, e.g. :-
   * override - helps avoid accidental virtual mismatches (of which there are a few).
   * lambda functions.
@@ -11,10 +13,7 @@ I hope to:
   * I have added doxygen documentation generation.
   * Hope to add _partial_ documentation, mostly for layout.
 * Reduce memory footprint of each control.
-* Fix type warnings.
 * Add more controls.
-* [Unicode Support](Unicode Support).
+* [Unicode Support](Unicode-Support).
 
-## Thanks
-
-* Thanks to Garry for a great UI.
+[1]: https://github.com/billyquith/GWEN/blob/gwork/README.md "Gwork details"
