@@ -11,6 +11,12 @@ GWEN TextObjects contain Unicode wide strings and narrow ASCII strings (i.e. the
 * Convert the whole library to use wide strings.
 * Allegro would have to convert to UTF8 on the fly (which it does now). (Cache converted strings?)
 
+### All narrow
+
+* See http://www.utf8everywhere.org
+* Use UTF-8 and remove TextObject.
+* Convert to wide where necessary. Mostly Windows.
+
 ### TextObject contains UTF8
 
 * Change the non-wide string in TextObject to be UTF8. This could then be passed to Renderers that require this (like Allegro).
