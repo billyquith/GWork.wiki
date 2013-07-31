@@ -14,6 +14,6 @@ I hope to:
   * Hope to add _partial_ documentation, mostly for layout.
 * Reduce memory footprint of each control.
 * Add more controls.
-* Improved [Unicode Support](Unicode%20Support).
+* Improved [Unicode Support](wiki/Unicode%20Support).
 
 [1]: https://github.com/billyquith/GWEN/blob/gwork/README.md "Gwork details"
