@@ -18,7 +18,9 @@ I hope to:
 
 ### SDL2
 
-* Built with shared libs: `./configure --enable-shared=no`
+* Build locally static (without shared libs): `./configure --enable-shared=no`
+* Macports:
+  * `sudo port install libsdl2 libsdl2_image libsdl2_ttf libsdl2_mixer +universal`  32/64 bit versions
 * iconv [64/32 bit issues](http://blog.wwwjfy.net/2011/03/02/compile-vim-7-3-in-mac-os-x-10-6-6/)
 
 [1]: https://github.com/billyquith/GWEN/blob/gwork/README.md "Gwork details"
