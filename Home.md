@@ -18,6 +18,7 @@ I hope to:
 
 ### SDL2
 
-Built with shared libs: `./configure --enable-shared=no`
+* Built with shared libs: `./configure --enable-shared=no`
+* iconv [64/32 bit issues](http://blog.wwwjfy.net/2011/03/02/compile-vim-7-3-in-mac-os-x-10-6-6/)
 
 [1]: https://github.com/billyquith/GWEN/blob/gwork/README.md "Gwork details"
