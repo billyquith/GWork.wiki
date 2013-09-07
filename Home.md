@@ -1,6 +1,6 @@
 ### Motivation
 
-The "gwork" (GWen foRK) _branch_ contains various changes. Please read the gwork branch [README][1] file for details.
+This fork contains various changes. Please read the gwork branch [README][1] for details.
 
 I hope to:
 
@@ -15,5 +15,9 @@ I hope to:
 * Reduce memory footprint of each control.
 * Add more controls.
 * Improved [Unicode Support](wiki/Unicode%20Support).
+
+### SDL2
+
+Built with shared libs: `./configure --enable-shared=no`
 
 [1]: https://github.com/billyquith/GWEN/blob/gwork/README.md "Gwork details"
