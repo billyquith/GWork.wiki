@@ -3,7 +3,7 @@ These are notes on how to build the samples for SFML2. They are not comprehensiv
 Windows
 -------
 
-You might download pre-compiled binaries, e.g. [Download libraries](http://www.sfml-dev.org/download.php)
+You can download the pre-compiled SFML2 binaries, e.g. [Download libraries](http://www.sfml-dev.org/download.php)
 
 Unzip somewhere, say into: `C:/libs/SFML-XY` where `SFML-XY` is the name of the directory containing the pre-compiled libs. This will contain an "include" and "lib" directories.
 
