@@ -12,7 +12,3 @@ E.g. `<codecvt>` Unicode support. This is implemented on libc++, but varies on l
 * `libstdc++` - the older C++03 C++ standard library.
 
 OSX has very good C++1y support through AppleClang. Linux is spotty in some areas. Trying to mix the two is problematic and I think causes link errors.
-
-## Travis command conflicts
-
-* `addons` conflicts with `install` - cannot have both.
