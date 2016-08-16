@@ -13,6 +13,6 @@ E.g. `<codecvt>` Unicode support. This is implemented on libc++, but varies on l
 
 OSX has very good C++1y support through AppleClang. Linux is spotty in some areas. Trying to mix the two is problematic and I think causes link errors.
 
-### Travis Linux differences
+## Travis command conflicts
 
-I have tested Gwork on Linux in Ubuntu 16 (clang 3.8) and Fedora 23 (GCC 5.3) and both compile and link with default cmake options. However both fail on Travis with the cmake (3.2.2).
+* `addons` conflicts with `install` - cannot have both.
