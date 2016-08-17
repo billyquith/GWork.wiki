@@ -12,3 +12,8 @@ E.g. `<codecvt>` Unicode support. This is implemented on libc++, but varies on l
 * `libstdc++` - the older C++03 C++ standard library.
 
 OSX has very good C++1y support through AppleClang. Linux is spotty in some areas. Trying to mix the two is problematic and I think causes link errors.
+
+## COMPILER variable ignored
+
+Travis sets `CXX` as the compiler family, i.e. g++-5 is simplified to g++. This is not clear in any documentation and can only really be seen the Ruby source. This is no use as the compiler version you want is ignored. Currently passing the `COMPILER` variable to cmake (by setting `CXX` myself) to make sure we get the correct compiler.
+
