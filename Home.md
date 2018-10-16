@@ -3,4 +3,3 @@ Various notes related to Gwork. Not documentation, as such, but may be useful if
 * [[Notes on using with SFML2]]
 * [[Travis Notes]]
 * [[Unicode Support]]
-* [[Platform macros]]
